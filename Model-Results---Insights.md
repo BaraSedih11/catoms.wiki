@@ -95,6 +95,13 @@ def loss_to_accuracy(loss):
 - **Connectivity management**: Balanced approach to temporary disconnection
 - **Performance**: 6 moves (Test Case 3)
 
+![image](https://github.com/user-attachments/assets/46d92714-aabe-4161-a399-54936dfa0251)
+
+
+![image](https://github.com/user-attachments/assets/1a284bbf-b134-4ced-9d3e-6144a2b9aa38)
+
+
+
 ---
 
 ## 🧪 Generalizability Validation
@@ -268,7 +275,3 @@ The enhanced robot path planning system successfully demonstrates:
 The system is **production-ready** for 3D robot self-reconfiguration tasks and provides a solid foundation for future enhancements in multi-robot coordination and path planning.
 
 ---
-
-*Generated on: December 2024*  
-*System Version: Enhanced Robot Path Planning v2.0*  
-*Total Development Time: Comprehensive optimization cycle* 
