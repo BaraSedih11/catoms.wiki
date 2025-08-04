@@ -1,4 +1,4 @@
-Welcome to the Catoms Wiki!
+Welcome to the Robot Path Finding Repo Wiki!
 
 There are two documentation files:
 
